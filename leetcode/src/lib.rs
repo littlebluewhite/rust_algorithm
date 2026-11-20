@@ -425,4 +425,5 @@ pub mod question{
     pub mod q2911;
     pub mod q2914;
     pub mod q2567;
+    pub mod q3041;
 }
