@@ -1,7 +1,7 @@
-use leetcode::question::q1267::count_servers;
+use leetcode::question::q3872::longest_arithmetic;
 
 fn main() {
-    // Input: grid = [[1,0],[0,1]]
-    // Output: 0
-    println!("{:?}", count_servers(vec![vec![1, 0], vec![0, 1]]));
+    // Input: nums = [9,7,5,10,1]
+    // Output: 5
+    println!("{:?}", longest_arithmetic(vec![9, 7, 5, 10, 1]));
 }

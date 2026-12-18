@@ -453,4 +453,5 @@ pub mod question{
     pub mod q1992;
     pub mod q3738;
     pub mod q2088;
+    pub mod q3872;
 }
